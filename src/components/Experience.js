@@ -33,6 +33,19 @@ const Experience = () => {
               fewer failed calls.
             </li>
             <li>
+              Rebuilt the public <b>CHIME/FRB</b> website (
+              <a
+                href="https://www.chime-frb.ca"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                chime-frb.ca
+              </a>
+              ) from scratch on <b>Next.js</b>, <b>PostgreSQL</b> and{" "}
+              <b>Kubernetes</b>, opening <b>4,500+ fast radio bursts</b> to
+              astronomers through searchable catalogs and a public API.
+            </li>
+            <li>
               Operating and scaling high-uptime <b>compute clusters</b> (petabyte-scale
               data flow): <b>containerized</b> legacy services, set up secure
               deployments with <b>Docker Secrets</b>, <b>Prometheus/Grafana</b>{" "}
@@ -45,6 +58,51 @@ const Experience = () => {
               and other <b>legacy architecture</b>; migrated critical
               functionality into the newer platforms and documented it for
               non-technical stakeholders.
+            </li>
+          </ul>
+        </>
+      ),
+    },
+    {
+      id: "afrokkstudio",
+      logoSrc: "/static/img/thumbs/afrokkstudio.png",
+      title: "Founder & Lead Engineer",
+      company: (
+        <a
+          href="https://afrokk.studio"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          afrokk.studio
+        </a>
+      ),
+      date: "May 2024 - Present",
+      time: "Part Time",
+      description: (
+        <>
+          <ul>
+            <li>
+              Founded <b>afrokk.studio</b>, a <b>boutique software studio</b>{" "}
+              that partners with a handful of founders at a time to build their
+              products <b>end to end</b>, across <b>fintech</b>,{" "}
+              <b>healthcare</b>, <b>compliance</b> & <b>analytics</b>.
+            </li>
+            <li>
+              Own <b>architecture and delivery</b> on every build: scope the
+              roadmap with founders, lead small engineering teams from{" "}
+              <b>prototype to production</b>, and keep products running after
+              launch.
+            </li>
+            <li>
+              <b>Rewrote the lending engine</b> of a digital lender with
+              automated loan models and grew its <b>loan portfolio</b> from{" "}
+              <b>US$75K to US$135K</b> (+80%) in a year.
+            </li>
+            <li>
+              Shipped <b>AI products</b> to production: <b>LLM</b> and{" "}
+              <b>speech-to-text</b> pipelines, <b>RAG</b> and{" "}
+              <b>embeddings</b>, document parsing, and <b>privacy-first</b> data
+              handling for healthcare.
             </li>
           </ul>
         </>
@@ -70,91 +128,23 @@ const Experience = () => {
               channel to produce <b>tech content</b> for a worldwide audience.
             </li>
             <li>
-              Managing top-tier brands including <b>Samsung</b>, <b>Google</b>,{" "}
-              <b>Chevrolet</b>, and more across diverse sectors.
+              Managing partnerships with top-tier brands including{" "}
+              <b>Samsung</b>, <b>Google</b>, <b>Chevrolet</b>, and more across
+              diverse sectors.
+            </li>
+            <li>
+              Generating over <b>3 million</b> monthly views by producing{" "}
+              <b>2,000+</b> videos to date on emerging tech, spanning{" "}
+              <b>smartphones</b>, <b>computers</b>, <b>electric vehicles</b>,
+              and more.
             </li>
             <li>
               Engineered a <b>VueJS</b> channel website and an interactive
-              Discord
-              <b> Python chatbot</b> to boost community engagement.
-            </li>
-            <li>
-              Generating over <b>3+ million</b> monthly views by producing{" "}
-              <b>2,000+ </b>
-              videos till to-date on emerging tech, spanning <b>
-                smartphones
-              </b>, <b>computers</b>, <b>electric vehicles</b>, and more.
+              Discord <b>Python chatbot</b> to boost community engagement.
             </li>
             <li>
               Enhanced views from <b>high CPM</b> regions by <b>40%</b> through
               SEO strategies, significantly boosting monetization potential.
-            </li>
-          </ul>
-        </>
-      ),
-    },
-    {
-      id: "afrokkdev",
-      logoSrc: "/static/img/thumbs/afrokkdesigns.png",
-      title: "Full Stack AI Developer",
-      company: (
-        <>
-          <a
-            href="https://github.com/afrokk-studio"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            afrokk.studio
-          </a>{" "}
-          /{" "}
-          <a
-            href="https://www.upwork.com/freelancers/afrokkdev"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Upwork
-          </a>
-        </>
-      ),
-      location: "Remote",
-      date: "2024 - Present",
-      time: "Part Time",
-      description: (
-        <>
-          <ul>
-            <li>
-              Shipped multiple <b>AI-enabled apps</b> and tools using{" "}
-              <b>Next.js</b>, <b>Node.js</b>, <b>Python</b>, and{" "}
-              <b>TypeScript</b>, from prototype to <b>production</b>. Global
-              clients in <b>fintech</b>, <b>healthcare</b>, <b>compliance</b> &{" "}
-              <b>analytics</b>.
-            </li>
-            <li>
-              <b>Led end-to-end handover</b> of a production{" "}
-              <b>microfinance / lending platform</b>: audited
-              codebase/credentials, enforced <b>RBAC</b>, rebuilt deployment
-              pipelines (<b>AWS</b>, <b>Jenkins</b>), and delivered a{" "}
-              <b>full handover package + architecture docs</b>.
-            </li>
-            <li>
-              <b>Delivered features</b> like an all-in-one <b>AI platform</b>,
-              chat-style <b>bot integrations</b>, and <b>AI PDF/OCR parsing</b>{" "}
-              workflows & built <b>LLM-driven features</b> (<b>RAG pipelines</b>
-              , <b>embeddings</b>, custom prompting).
-            </li>
-            <li>
-              Built backend <b>APIs</b>, <b>admin dashboards</b>, and basic{" "}
-              <b>observability</b> (<b>auth</b>, <b>RBAC</b>,{" "}
-              <b>environment isolation</b>, <b>logging/monitoring</b>) so
-              non-technical teams could operate the system without engineering
-              support.
-            </li>
-            <li>
-              Advised founders on <b>feasibility</b>, <b>scope</b>, <b>cost</b>,
-              and timeline for idea-stage products; produced{" "}
-              <b>technical audits</b>, <b>phased roadmaps</b>, ERDs, and system
-              diagrams so they could ship a <b>credible demo</b> for investors
-              without <b>burning budget</b>.
             </li>
           </ul>
         </>
@@ -240,7 +230,8 @@ const Experience = () => {
                     <div className="rb-right">
                       <h6>{experience.title}</h6>
                       <label>
-                        {experience.company} | {experience.location} |{" "}
+                        {experience.company} |{" "}
+                        {experience.location && <>{experience.location} | </>}
                         {experience.date}
                       </label>
                       {experience.time === "Full Time" && (
