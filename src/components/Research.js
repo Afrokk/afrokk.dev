@@ -10,6 +10,7 @@ const Research = () => {
   const INITIAL_DISPLAY_COUNT = 3;
 
   const PRIORITY_DOIS = [
+    "10.3847/1538-4365/ae3828",
     "10.3847/2041-8213/adf62f",
     "10.48550/arXiv.2509.06208",
   ];
