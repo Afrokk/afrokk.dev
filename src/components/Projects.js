@@ -71,8 +71,22 @@ const Projects = () => {
         <div className="container">
           <div className="title project-section-title" id="projects">
             <h3>Software Portfolio.</h3>
+            <p className="portfolio-intro">
+              Through {" "}
+              <a
+                href="https://afrokk.studio"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                afrokk.studio
+              </a> {" "}
+              (shameless plug), I partner with a handful of
+              founders at a time. I lead each build end&nbsp;to&nbsp;end, from first
+              sketch to launch and beyond. Below is a selection, alongside my
+              work at McGill and a few projects of my own.
+            </p>
             {showAlert && (
-              <div className="alert alert-info d-block mt-5" role="alert">
+              <div className="alert alert-info d-block mt-4" role="alert">
                 <button
                   type="button"
                   className="close"

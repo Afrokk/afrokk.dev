@@ -536,6 +536,25 @@
 		@include down-md
 			margin-bottom: 30px
 
+// body copy like the About paragraph; only the spacing under the heading is set here
+.portfolio-intro
+	max-width: 880px
+	margin: 28px 0 0
+	text-wrap: pretty
+	// two even lines on wider screens instead of a ragged block with a short last line
+	@media (min-width: 768px)
+		text-wrap: balance
+	@include down-md
+		margin-top: 0
+	a
+		color: $px-link-text
+		text-decoration: none
+		.theme-light &
+			font-weight: bold
+			color: $px-theme
+		&:hover
+			color: #b700fa
+
 .about-info
 	@include up-lg
 		padding-left: 50px
