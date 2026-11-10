@@ -19,10 +19,10 @@ const Experience = () => {
         <>
           <ul>
             <li>
-              <b>Senior Full-stack / Infrastructure engineer</b> at McGill University,
-              building and maintaining <b>high-uptime web platforms</b>,{" "}
-              <b>data processing systems</b>, and{" "}
-              <b>compute cluster infrastructure</b> used for large-scale
+              <b>Senior Full-stack / Infrastructure engineer</b> at McGill
+              University, building and maintaining{" "}
+              <b>high-uptime web platforms</b>, <b>data processing systems</b>,
+              and <b>compute cluster infrastructure</b> used for large-scale
               astrophysical research.
             </li>
             <li>
@@ -46,11 +46,12 @@ const Experience = () => {
               astronomers through searchable catalogs and a public API.
             </li>
             <li>
-              Operating and scaling high-uptime <b>compute clusters</b> (petabyte-scale
-              data flow): <b>containerized</b> legacy services, set up secure
-              deployments with <b>Docker Secrets</b>, <b>Prometheus/Grafana</b>{" "}
-              monitoring, automated backups/cron jobs, and recovery workflows
-              for missing data and hardware issues (ZFS, disks, LDAP auth).
+              Operating and scaling high-uptime <b>compute clusters</b>{" "}
+              (petabyte-scale data flow): <b>containerized</b> legacy services,
+              set up secure deployments with <b>Docker Secrets</b>,{" "}
+              <b>Prometheus/Grafana</b> monitoring, automated backups/cron jobs,
+              and recovery workflows for missing data and hardware issues (ZFS,
+              disks, LDAP auth).
             </li>
             <li>
               <b>Led frontend work</b> on new features in <b>React</b> while
@@ -100,9 +101,9 @@ const Experience = () => {
             </li>
             <li>
               Shipped <b>AI products</b> to production: <b>LLM</b> and{" "}
-              <b>speech-to-text</b> pipelines, <b>RAG</b> and{" "}
-              <b>embeddings</b>, document parsing, and <b>privacy-first</b> data
-              handling for healthcare.
+              <b>speech-to-text</b> pipelines, <b>RAG</b> and <b>embeddings</b>,
+              document parsing, and <b>privacy-first</b> data handling for
+              healthcare.
             </li>
           </ul>
         </>
@@ -153,12 +154,9 @@ const Experience = () => {
     {
       id: "geeksultd",
       logoSrc: "/static/img/thumbs/geeksultd.png",
+      logoMono: true,
       title: "Co-Founder",
-      company: (
-        <a href="https://www.geeksultd.com/" target="_blank">
-          GeeksULTD
-        </a>
-      ),
+      company: "GeeksULTD",
       location: "Remote",
       date: "May 2016 - Feb 2019",
       time: "Part Time",
@@ -221,6 +219,9 @@ const Experience = () => {
                       <Image
                         src={experience.logoSrc}
                         alt="logo"
+                        className={
+                          experience.logoMono ? "rb-logo-mono" : undefined
+                        }
                         width={350}
                         height={350}
                       />
