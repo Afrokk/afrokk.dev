@@ -149,13 +149,26 @@
 		padding: 0
 
 	.logo-text
-		font-family: monospace
-		font-weight: 600
-		color: $px-white
+		font-family: "Rubik", sans-serif
+		font-weight: 700
 		font-size: 22px
+		letter-spacing: -0.025em
 		line-height: 1
+		color: $px-white
+		text-decoration: none
 		.theme-light &
 			color: $px-dark
+
+		.logo-dot
+			color: $px-link-text
+			.theme-light &
+				color: $px-theme
+
+		.logo-tld
+			font-weight: 400
+			color: rgba($px-white, 0.55)
+			.theme-light &
+				color: rgba($px-dark, 0.6)
 
 .toggler-menu
 	width: 40px

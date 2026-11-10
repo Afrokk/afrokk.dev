@@ -6,7 +6,6 @@ import SocialIcons from "@/components/SocialIcons";
 
 const Sidebar = ({ blog }) => {
   const [sideBarToggle, setSideBarToggle] = useState(false);
-  const logoText = "<afrokk.dev/>";
   useEffect(() => {
     if (!blog) {
       ActiveSection();
@@ -18,7 +17,9 @@ const Sidebar = ({ blog }) => {
         <div className="d-flex">
           <div className="navbar-brand">
             <Link href="/" className="logo-text">
-              {logoText}
+              afrokk
+              <span className="logo-dot">.</span>
+              <span className="logo-tld">dev</span>
             </Link>
           </div>
           <button
