@@ -16,11 +16,4 @@
 
 ## About
 
-My personal developer portfolio built from scratch with React and NextJS. 
-
-
-## Contact
-
-Afrasiyab (Afrokk) Khan -  [afrokk.design](https://afrokk.design/home) - [LinkedIn](https://www.linkedin.com/in/afrasiyab-k/) - [@afrokk_](https://www.instagram.com/afrokk_/) - hi@afrokk.dev
-
-ANOTHER PROJECT: Check out <strong>Litmus</strong>: [https://github.com/Afrokk/litmus.tools](https://github.com/Afrokk/litmus.tools)
+My personal developer portfolio built from scratch with React and NextJS.
