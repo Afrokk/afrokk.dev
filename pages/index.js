@@ -9,10 +9,12 @@ import Experience from "@/components/Experience";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import Research from "@/components/Research";
+import SEO from "@/components/SEO";
 
 const Index = () => {
   return (
     <Layout>
+      <SEO />
       <section
         id="home"
         data-nav-tooltip="Home"

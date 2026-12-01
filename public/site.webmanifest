@@ -1,7 +1,7 @@
 {
-  "name": "Afrokk - Software Engineer Portfolio",
+  "name": "Afrokk Khan · Software Engineer",
   "short_name": "Afrokk",
-  "description": "Software Engineering portfolio showcasing projects, experience, and skills in full-stack development and UI/UX design.",
+  "description": "Portfolio of Afrokk Khan: software engineer at McGill University, CTO at Seed Jamaica and founder of afrokk.studio.",
   "start_url": "/",
   "scope": "/",
   "icons": [
@@ -9,18 +9,17 @@
       "src": "/android-chrome-192x192.png",
       "sizes": "192x192",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     },
     {
       "src": "/android-chrome-512x512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     }
   ],
   "theme_color": "#7b2cbf",
-  "background_color": "#0f0f0f",
+  "background_color": "#15101a",
   "display": "standalone",
-  "orientation": "portrait-primary",
   "categories": ["portfolio", "technology", "business"]
 }
