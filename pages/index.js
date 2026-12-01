@@ -29,7 +29,7 @@ const Index = () => {
                   <h6>Hello &#128075;, I'm</h6>
                   <h1 className="font-alt">Afrokk.</h1>
                   <p className="desc">
-                    Software Engineer and with a parallel 7-year tech industry
+                    Software Engineer with a parallel 7-year tech industry
                     journey, managing a 1.7M subs YT channel, former founder of
                     a tech news website, and an avid freelancer with works
                     featured in Forbes, Uber, and more. Currently based in
