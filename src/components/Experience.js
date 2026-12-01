@@ -91,15 +91,24 @@ const Experience = () => {
               <b>healthcare</b>, <b>compliance</b> & <b>analytics</b>.
             </li>
             <li>
+              <b>CTO</b> at{" "}
+              <a
+                href="https://www.seedja.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Seed Jamaica
+              </a>
+              , a digital microfinance company. Joined as a founding engineer,{" "}
+              <b>rewrote the lending engine</b> with automated loan models, and
+              grew the <b>loan portfolio</b> from <b>US$75K to US$135K</b>{" "}
+              (+80%) in a year.
+            </li>
+            <li>
               Own <b>architecture and delivery</b> on every build: scope the
               roadmap with founders, lead small engineering teams from{" "}
               <b>prototype to production</b>, and keep products running after
               launch.
-            </li>
-            <li>
-              <b>Rewrote the lending engine</b> of a digital lender with
-              automated loan models and grew its <b>loan portfolio</b> from{" "}
-              <b>US$75K to US$135K</b> (+80%) in a year.
             </li>
             <li>
               Shipped <b>AI products</b> to production: <b>LLM</b> and{" "}
