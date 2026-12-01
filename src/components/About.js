@@ -19,8 +19,8 @@ const About = () => {
                     className="mx-auto my-auto"
                     width={500}
                     height={500}
-                    title="An image collage showcasing my favourite hobbies/things."
-                    alt="An image collage showcasing my favourite hobbies/things."
+                    title="A few of my favourite things: cars, photography, and my cat."
+                    alt="Collage of a car engine bay, Afrokk with a red Mustang in the desert, a white cat on a gaming PC, and a mirrorless camera"
                   />
                 </div>
               </div>

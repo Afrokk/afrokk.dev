@@ -5,6 +5,7 @@ const Experience = () => {
   const resumeData = [
     {
       id: "mcgill",
+      logoAlt: "McGill University logo",
       logoSrc: "/static/img/thumbs/mcgill.png",
       title: "Software Developer",
       company: (
@@ -66,6 +67,7 @@ const Experience = () => {
     },
     {
       id: "afrokkstudio",
+      logoAlt: "afrokk.studio logo",
       logoSrc: "/static/img/thumbs/afrokkstudio.png",
       title: "Founder & Lead Engineer",
       company: (
@@ -111,6 +113,7 @@ const Experience = () => {
     },
     {
       id: "yt",
+      logoAlt: "xeetechcare YouTube channel logo",
       logoSrc: "/static/img/thumbs/yt.png",
       title: "Creative Development Manager",
       company: (
@@ -153,6 +156,7 @@ const Experience = () => {
     },
     {
       id: "geeksultd",
+      logoAlt: "GeeksULTD logo",
       logoSrc: "/static/img/thumbs/geeksultd.png",
       logoMono: true,
       title: "Co-Founder",
@@ -218,7 +222,7 @@ const Experience = () => {
                     <div className="rb-left">
                       <Image
                         src={experience.logoSrc}
-                        alt="logo"
+                        alt={experience.logoAlt}
                         className={
                           experience.logoMono ? "rb-logo-mono" : undefined
                         }

@@ -66,8 +66,7 @@ const Index = () => {
                     width={666}
                     height={666}
                     src="/static/img/feature-img.png"
-                    title="Me"
-                    alt="A picture of me"
+                    alt="Afrokk Khan at a mountain overlook"
                     priority
                   />
                 </div>

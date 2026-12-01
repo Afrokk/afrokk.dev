@@ -45,7 +45,7 @@ const Sidebar = ({ blog }) => {
                   src="/static/img/nav-me.jpg"
                   width={91}
                   height={90}
-                  alt="Thumb image."
+                  alt="Portrait of Afrokk Khan"
                 />
               </div>
               <h5>
